@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sharlene — mini landing</title>
+  <style>
+    :root{
+      --bg1:#f2fff2;
+      --bg2:#e8fff0;
+      --accent:#2c7a3b;
+      --muted:#556;
+      --card:#ffffff;
+      --radius:18px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;}
+    body{
+      margin:0;
+      min-height:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(180deg,var(--bg1),var(--bg2));
+      padding:24px;
+      color:var(--muted);
+    }
+    .card{
+      width:100%;
+      max-width:760px;
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 10px 30px rgba(20,30,20,0.08);
+      padding:28px;
+      gap:18px;
+      display:grid;
+      grid-template-columns: 1fr 260px;
+    }
+    header{
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+    }
+    h1{margin:0; font-size:28px; color:var(--accent);}
+    p.lead{margin:0; color:#445; font-weight:500;}
+    .bio{margin-top:6px; font-size:14px; color:#556;}
+    .links{display:flex; gap:10px; margin-top:10px;}
+    .pill{padding:8px 12px; border-radius:999px; font-size:13px; background:#f3fff4; color:var(--accent); text-decoration:none; border:1px solid rgba(44,122,59,0.08);}
+    .content{display:flex; flex-direction:column; gap:14px; margin-top:12px;}
+    .item{padding:12px; border-radius:12px; background:linear-gradient(180deg,#ffffff,#fbfffb); border:1px solid rgba(10,10,10,0.03);}
+    .item h3{margin:0; font-size:15px; color:#2b5c33;}
+    .item p{margin:6px 0 0 0; font-size:14px;}
+    .right{
+      padding-left:18px;
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+    .avatar{
+      width:100%;
+      height:220px;
+      border-radius:12px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:44px;
+      background:linear-gradient(135deg,#e6fff0,#fffef7);
+      border:1px solid rgba(20,100,50,0.04);
+    }
+    footer{grid-column:1/-1; font-size:12px; color:#889; margin-top:6px;}
+    @media (max-width:780px){
+      .card{grid-template-columns: 1fr; padding:18px;}
+      .right{padding-left:0;}
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div>
+      <header>
+        <h1>Sharlene Chen</h1>
+        <p class="lead">CS student • writer • plant-and-food-obsessed</p>
+        <p class="bio">I build tiny things that mix code and story: micro-sites, fanfic scenes, and food experiments. Currently shipping quick wins and learning to finish more projects.</p>
+        <div class="links">
+          <a class="pill" href="#" onclick="alert('Replace with LinkedIn or GitHub link')">LinkedIn</a>
+          <a class="pill" href="#" onclick="alert('Replace with email link')">Email</a>
+        </div>
+      </header>
+
+      <section class="content">
+        <article class="item">
+          <h3>📸 Quick thing: Photo + recipe</h3>
+          <p>Favorite tiny win: baked cream puffs that actually worked. Recipe: choux + vanilla pastry cream. (Will add full recipe here.)</p>
+        </article>
+
+        <article class="item">
+          <h3>✍️ Micro ficlet (30s read)</h3>
+          <p>"He leans in like gravity — just to check the way my hair falls. I tell him it's fine; he tucks one strand behind my ear anyway." — a POV exchange in 120 words.</p>
+        </article>
+
+        <article class="item">
+          <h3>🚀 Current side project</h3>
+          <p>A single-file landing page (this!). Next: wire up a tiny "Latest" blog post feed.</p>
+        </article>
+      </section>
+    </div>
+
+    <aside class="right">
+      <div class="avatar">🌿🍜</div>
+
+      <div class="item" style="padding:12px;">
+        <h3>Mini To-Do (2 hours)</h3>
+        <p style="margin:6px 0 0 0; font-size:13px;">Edit this page: replace the avatar emoji with your selfie, swap the recipe text for your cream puff recipe, and paste one 200-word ficlet. Commit to GitHub and enable Pages if you want it live.</p>
+      </div>
+
+      <div class="item">
+        <h3>Why this matters</h3>
+        <p>Small wins build momentum. One shipped tiny page = confidence to finish a full site later.</p>
+      </div>
+    </aside>
+
+    <footer>Made for a 2-hour win • change anything you want • built with emojis and optimism</footer>
+  </main>
+</body>
+</html>
